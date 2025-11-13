@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# React
+node_modules/
+build/
+
+# macOS
+.DS_Store
+
+# Dataset (optional)
+chemicals.csv
